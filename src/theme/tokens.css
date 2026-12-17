@@ -1,0 +1,65 @@
+/* PLAN.md section 6.1. The only place raw colors live. */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #FAF8F3;
+  --surface: #FFFFFF;
+  --surface-nav: #FFFFFF;
+  --border: #E7E2D7;
+  --text: #16181D;
+  --text-muted: #6E6B64;
+  --text-subtle: #75726A;
+  --brand: #FCD50F;
+  --on-brand: #020712;
+  --ink: #020712;
+  --on-ink: #F2F0EA;
+  --on-ink-muted: #A9AEB6;
+  --danger: #C23F2E;
+  --info: #2F5FB8;
+  --success: #297C4E;
+  --neutral: #716E67;
+  --control-border: #8A867D;
+
+  /* Theme-dependent choices from section 6.4, so components never branch on theme. */
+  --tab-active: var(--text);
+  --tab-underline: var(--brand);
+  --avatar-bg: var(--ink);
+  --avatar-fg: var(--brand);
+  --ink-border: transparent;
+
+  --scrim: rgb(2 7 18 / 0.45);
+  --shadow: 0 8px 32px rgb(2 7 18 / 0.14);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0A0E16;
+  --surface: #141A25;
+  --surface-nav: #0F141E;
+  --border: #222A37;
+  --text: #ECEAE4;
+  --text-muted: #9AA0A8;
+  --text-subtle: #7D838C;
+  --brand: #FCD50F;
+  --on-brand: #020712;
+  --ink: #141A25;
+  --on-ink: #ECEAE4;
+  --on-ink-muted: #9AA0A8;
+  --danger: #F07A66;
+  --info: #7FA6F0;
+  --success: #5FC48C;
+  --neutral: #868C94;
+  --control-border: #6B7280;
+
+  --tab-active: var(--brand);
+  --tab-underline: transparent;
+  --avatar-bg: var(--brand);
+  --avatar-fg: var(--on-brand);
+  --ink-border: var(--border);
+
+  --scrim: rgb(0 0 0 / 0.6);
+  --shadow: 0 8px 32px rgb(0 0 0 / 0.45);
+}
+
+:root { --hairline: 1px; }
+@media (min-resolution: 2dppx) { :root { --hairline: 0.5px; } }
